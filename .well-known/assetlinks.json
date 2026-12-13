@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.talkingslp.dengnishuo",
+      "sha256_cert_fingerprints": [
+        "2B:F6:99:BF:6E:59:BC:50:46:E2:5D:34:23:9F:89:68:52:E7:A1:E1:32:95:20:2F:44:F3:43:09:D1:C9:12:BD"
+      ]
+    }
+  }
+]
