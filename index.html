@@ -443,6 +443,16 @@ html.is-standalone #install .ways,html.is-standalone #install .pwa-btn{display:n
 html.is-ios #install .way.ios{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand-soft)}
 html.is-android #install .way.android{border-color:var(--brand);box-shadow:0 0 0 2px var(--brand-soft)}
 #install .pwa-done{background:var(--brand-soft);color:var(--brand-ink);border-radius:14px;padding:14px 16px;font-weight:700}
+
+/* 平板：練習畫面放大 */
+@media (min-width:760px) and (min-height:600px){
+  .wrap{max-width:min(800px, max(560px, calc((100dvh - 390px) * 1.333)))}
+  .ask{font-size:2rem}
+  .hint{padding:20px 24px}
+  .hint .tx{font-size:1.85rem}
+  .hint .lv{font-size:1.05rem}
+  .prev{font-size:1.1rem}
+}
 </style>
 </head>
 <body>
